@@ -1,0 +1,26 @@
+name: flutter_app_3
+description: Multi-model AI assistant and private document workspace.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_selector: ^1.1.0
+  flutter_markdown_plus: ^1.0.12
+  http: ^1.6.0
+  material_ui: ^1.11.1
+  shared_preferences: ^2.5.6
+  supabase_flutter: ^2.18.3
+  uuid: ^4.6.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
